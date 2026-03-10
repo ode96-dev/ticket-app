@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Spring Music Festival",
+    "description": "An all-day outdoor festival with local bands, food trucks, and craft vendors.",
+    "price": 45,
+    "totalTickets": 250,
+    "location": "Central Park Amphitheater",
+    "eventDate": 1754073600000,
+    "userId": "user_abc123"
+  },
+  {
+    "name": "Tech Startup Meetup",
+    "description": "A networking event for founders, investors, and engineers to share ideas and make connections.",
+    "price": 0,
+    "totalTickets": 150,
+    "location": "Downtown Co-working Space",
+    "eventDate": 1754774400000,
+    "userId": "user_def456"
+  },
+  {
+    "name": "Charity 5K Run",
+    "description": "A fun 5K run to raise funds for local schools. Includes post-run snacks and awards.",
+    "price": 25,
+    "totalTickets": 500,
+    "location": "Riverside Park",
+    "eventDate": 1755388800000,
+    "userId": "user_ghi789"
+  },
+  {
+    "name": "Culinary Arts Workshop",
+    "description": "Hands-on cooking classes led by top chefs. All skill levels welcome.",
+    "price": 75,
+    "totalTickets": 40,
+    "location": "Riverfront Culinary Studio",
+    "eventDate": 1755993600000,
+    "userId": "user_jkl012"
+  },
+  {
+    "name": "Outdoor Movie Night",
+    "description": "Relax under the stars with a classic film and popcorn. Bring a blanket.",
+    "price": 12,
+    "totalTickets": 200,
+    "location": "City Square Park",
+    "eventDate": 1756608000000,
+    "userId": "user_mno345"
+  },
+  {
+    "name": "Artisan Market",
+    "description": "Shop unique handmade goods from local makers, enjoy live music, and sample treats.",
+    "price": 0,
+    "totalTickets": 300,
+    "location": "Old Town Market Hall",
+    "eventDate": 1757222400000,
+    "userId": "user_pqr678"
+  },
+  {
+    "name": "Beginner Yoga Retreat",
+    "description": "A peaceful weekend retreat focused on gentle yoga, meditation, and self-care.",
+    "price": 120,
+    "totalTickets": 60,
+    "location": "Lakeside Wellness Center",
+    "eventDate": 1757827200000,
+    "userId": "user_stu901"
+  },
+  {
+    "name": "Indie Game Showcase",
+    "description": "Discover new indie games and meet the developers at this interactive showcase.",
+    "price": 20,
+    "totalTickets": 180,
+    "location": "Tech Hub Convention Center",
+    "eventDate": 1758432000000,
+    "userId": "user_vwx234"
+  },
+  {
+    "name": "Wine Tasting Evening",
+    "description": "Sample boutique wines paired with artisan cheeses in a relaxed setting.",
+    "price": 55,
+    "totalTickets": 80,
+    "location": "Sunset Vineyard Lounge",
+    "eventDate": 1759036800000,
+    "userId": "user_yza567"
+  },
+  {
+    "name": "DIY Furniture Workshop",
+    "description": "Build your own wooden shelf with expert guidance. Tools and materials provided.",
+    "price": 95,
+    "totalTickets": 30,
+    "location": "Maker Space Workshop",
+    "eventDate": 1759641600000,
+    "userId": "user_bcd890"
+  }
+]
